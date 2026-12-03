@@ -1,0 +1,164 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #202936;
+}
+
+header {
+    background: #183c35;
+    color: white;
+    padding: 24px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin-bottom: 0;
+}
+
+main {
+    max-width: 1000px;
+    margin: 24px auto;
+    padding: 0 16px;
+}
+
+section {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 16px;
+    box-shadow: 0 2px 8px #00000008;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 20px;
+}
+
+.summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    background: transparent;
+    padding: 0;
+    box-shadow: none;
+}
+
+.summary article {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.summary h2 {
+    margin: 12px 0 0;
+    font-size: 26px;
+    overflow-wrap: anywhere;
+}
+
+.income {
+    color: #16834b;
+}
+
+.expense {
+    color: #dc3545;
+}
+
+form,
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+input,
+select,
+button {
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid #d5dce2;
+    border-radius: 8px;
+    font: inherit;
+    max-width: 100%;
+}
+
+input,
+select {
+    flex: 1;
+    min-width: 130px;
+    background: white;
+}
+
+button {
+    background: #246b56;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #194b3d;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.transaction:last-child {
+    border-bottom: none;
+}
+
+.transaction p {
+    margin: 6px 0;
+    overflow-wrap: anywhere;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.delete-btn {
+    background: #dc3545;
+}
+
+.delete-btn:hover {
+    background: #b42332;
+}
+
+#error {
+    color: #dc3545;
+}
+
+@media (max-width: 600px) {
+    .summary {
+        grid-template-columns: 1fr;
+    }
+
+    form,
+    .filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
